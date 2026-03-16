@@ -7,6 +7,8 @@
   <img src="https://img.shields.io/badge/AI-Powered-purple.svg" alt="AI Powered">
 </p>
 
+> **English** | [中文](README_zh.md)
+>
 > **AI-powered Git repository intelligence in your terminal.** Scan any repo and get instant insights about code health, architecture, dependencies, and risks — all in seconds.
 
 ## ✨ Features
